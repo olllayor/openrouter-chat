@@ -9,7 +9,7 @@ bidict==0.23.1
 certifi==2024.12.14
 charset-normalizer==3.4.1
 click==8.1.8
-django==5.1.5
+django==5.1.15
 docutils==0.21.2
 fastapi==0.115.7
 frozenlist==1.5.0
