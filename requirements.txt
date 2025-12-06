@@ -45,7 +45,7 @@ sseclient==0.0.27
 sseclient-py==1.8.0
 starlette==0.45.3
 typing-extensions==4.12.2
-urllib3==2.3.0
+urllib3==2.6.0
 uvicorn==0.34.0
 uvloop==0.21.0
 vbuild==0.8.2
